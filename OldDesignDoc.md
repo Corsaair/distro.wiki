@@ -1,7 +1,8 @@
 Old Design Document
 ===================
 
-== Introduction ==
+Introduction
+------------
 
 The how, why, what, etc. of how the distro tool should work.
 
@@ -14,7 +15,8 @@ participation and comments welcome (anyone can be added as contributor)
  * send an email `[my username] @ gmail (dot) com`
  * or simply comment on this page
 
-== The Problems ==
+The Problems
+------------
 
 Currently most AS3 libraries are poorly distributed:
  * a simple `*.swc` file that may or may not contains other 3rd party libraries
@@ -27,7 +29,8 @@ Currently most AS3 libraries are poorly distributed:
  * etc.
 
 
-== The Potential Solution ==
+The Potential Solution
+----------------------
 
 Learn from our peers (other languages) like Python, Ruby, Perl, etc.<br>
 and mimic for our own need (Flash Community in the large) a similar distribution mechanism<br>
@@ -70,7 +73,8 @@ the *distro* tool should be able to replace this process in a simple way<br>
 so you can replace `zip file1.swc readme.txt` with `distro -build file1.swc readme.txt`.
 
 
-== Adobe Extension Manager ==
+Adobe Extension Manager
+-----------------------
 
 > Easily install new extensions and manage the ones you already have
 with the Adobe Extension Manager. It runs side-by-side
@@ -95,11 +99,13 @@ here some difficulties you can encounter with this tool:
 TODO
 
 
-== Runtime Compatibility ==
+Runtime Compatibility
+---------------------
 
 TODO
 
-== Future ==
+Future
+------
 
 By extension we could aslo want a "make" or build tool (again could be based on tamarin, single exe no dependencies), but let's consider this as another project for the moment.
 
@@ -112,7 +118,8 @@ TODO
 
 
 
-== References ==
+References
+----------
 
  * [The real problem with Java in Linux distros](http://fnords.wordpress.com/2010/09/24/the-real-problem-with-java-in-linux-distros/)
  * [Java Build Systems: A Sad State of Affairs](http://grok-code.com/538/java-build-systems-a-sad-state-of-affairs/)
