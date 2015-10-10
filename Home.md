@@ -4,7 +4,7 @@ Welcome to the distro wiki!
 and build with [redtamarin](https://github.com/Corsaair/redtamarin).
 
 The purpose of **distro** is to provide a command-line tool to help
-manage, install, update, etc. ActionScript 3.0 libraries.
+manage, install, update, etc. ActionScript 3.0 libraries and/or other command-line tools.
 
 Design
 ------
